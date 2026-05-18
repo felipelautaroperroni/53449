@@ -1,8 +1,4 @@
-x = 2 + 3
-y = 3
-z = x + y
-z
-
-
-
-
+tablero DashboardVentas {
+    fuente datos_ventas tipo csv ruta "data/ventas.csv";
+    metrica total_monto = suma(datos_ventas.monto);
+}

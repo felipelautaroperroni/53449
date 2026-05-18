@@ -1,0 +1,4 @@
+tablero SistemaAlertas {
+    metrica stock_critico = contar(inventario.id);
+    alerta si stock_critico < 5 entonces "Alerta: Inventario bajo";
+}

@@ -1,0 +1,6 @@
+tablero ErrorSintaxis2 {
+    grafico mi_grafico {
+        tipo barras;
+        usar datos;
+    }
+}

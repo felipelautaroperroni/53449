@@ -1,0 +1,3 @@
+tablero ErrorSintaxis1 {
+    fuente datos tipo json ruta "api/data"
+}

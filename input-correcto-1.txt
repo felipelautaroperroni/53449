@@ -1,0 +1,7 @@
+tablero ControlFinanciero {
+    filtro transacciones.año >= 2026;
+    grafico reporte_anual {
+        tipo = barras;
+        usar = transacciones;
+    }
+}
